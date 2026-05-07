@@ -1,0 +1,7 @@
+2026-04-20 11:48:41,841 - agent - WARNING - agent_tools.py:76 - [fetch_external_data]未能检索到用户：1001在2025-01的使用记录数据
+2026-04-20 19:26:52,277 - agent - WARNING - agent_tools.py:76 - [fetch_external_data]未能检索到用户：1001在2025-01的使用记录数据
+2026-04-20 19:31:13,647 - agent - WARNING - agent_tools.py:81 - [fetch_external_data]未能检索到用户：1001在2025-13的使用记录数据
+2026-04-20 19:31:24,749 - agent - WARNING - agent_tools.py:81 - [fetch_external_data]未能检索到用户：1001在2025-12的使用记录数据
+2026-04-20 20:38:54,186 - agent - WARNING - agent_tools.py:89 - [fetch_external_data]未能检索到用户数据
+2026-04-20 20:46:57,445 - agent - WARNING - agent_tools.py:89 - [fetch_external_data]未能检索到用户数据
+2026-04-20 20:47:29,847 - agent - WARNING - agent_tools.py:89 - [fetch_external_data]未能检索到用户数据

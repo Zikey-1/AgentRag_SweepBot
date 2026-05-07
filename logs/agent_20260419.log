@@ -1,0 +1,31 @@
+2026-04-19 20:33:43,743 - agent - ERROR - prompt_loader.py:45 - [load_report_prompts]在yaml配置项中没有report_prompt_path配置项
+2026-04-19 21:58:41,229 - agent - ERROR - vector_store.py:98 - [加载数据库]e:\Development\RAG_Agent开发\data\扫地机器人100问.txt加载失败: Error loading e:\Development\RAG_Agent开发\data\扫地机器人100问.txt,exc_info=True
+2026-04-19 21:58:41,229 - agent - ERROR - vector_store.py:98 - [加载数据库]e:\Development\RAG_Agent开发\data\扫描一体机机器人100问.txt加载失败: Error loading e:\Development\RAG_Agent开发\data\扫描一体机机器人100问.txt,exc_info=True
+2026-04-19 21:58:41,230 - agent - ERROR - vector_store.py:98 - [加载数据库]e:\Development\RAG_Agent开发\data\故障排除.txt加载失败: Error loading e:\Development\RAG_Agent开发\data\故障排除.txt,exc_info=True
+2026-04-19 21:58:41,231 - agent - ERROR - vector_store.py:98 - [加载数据库]e:\Development\RAG_Agent开发\data\维护保养.txt加载失败: Error loading e:\Development\RAG_Agent开发\data\维护保养.txt,exc_info=True
+2026-04-19 21:58:41,232 - agent - ERROR - vector_store.py:98 - [加载数据库]e:\Development\RAG_Agent开发\data\选购指南.txt加载失败: Error loading e:\Development\RAG_Agent开发\data\选购指南.txt,exc_info=True
+2026-04-19 22:06:14,519 - agent - INFO - vector_store.py:96 - [加载知识库]e:\Development\RAG_Agent开发\data\扫地机器人100问.txt 内容加载成功
+2026-04-19 22:06:17,472 - agent - INFO - vector_store.py:96 - [加载知识库]e:\Development\RAG_Agent开发\data\扫描一体机机器人100问.txt 内容加载成功
+2026-04-19 22:06:20,212 - agent - INFO - vector_store.py:96 - [加载知识库]e:\Development\RAG_Agent开发\data\故障排除.txt 内容加载成功
+2026-04-19 22:06:22,923 - agent - INFO - vector_store.py:96 - [加载知识库]e:\Development\RAG_Agent开发\data\维护保养.txt 内容加载成功
+2026-04-19 22:06:25,757 - agent - INFO - vector_store.py:96 - [加载知识库]e:\Development\RAG_Agent开发\data\选购指南.txt 内容加载成功
+2026-04-19 22:08:22,842 - agent - INFO - vector_store.py:74 - [加载知识库]e:\Development\RAG_Agent开发\data\扫地机器人100问.txt内容已经存在知识库内，跳过
+2026-04-19 22:08:22,843 - agent - INFO - vector_store.py:74 - [加载知识库]e:\Development\RAG_Agent开发\data\扫描一体机机器人100问.txt内容已经存在知识库内，跳过
+2026-04-19 22:08:22,844 - agent - INFO - vector_store.py:74 - [加载知识库]e:\Development\RAG_Agent开发\data\故障排除.txt内容已经存在知识库内，跳过
+2026-04-19 22:08:22,844 - agent - INFO - vector_store.py:74 - [加载知识库]e:\Development\RAG_Agent开发\data\维护保养.txt内容已经存在知识库内，跳过
+2026-04-19 22:08:22,844 - agent - INFO - vector_store.py:74 - [加载知识库]e:\Development\RAG_Agent开发\data\选购指南.txt内容已经存在知识库内，跳过
+2026-04-19 22:13:04,586 - agent - INFO - vector_store.py:74 - [加载知识库]e:\Development\RAG_Agent开发\data\扫地机器人100问.txt内容已经存在知识库内，跳过
+2026-04-19 22:13:04,586 - agent - INFO - vector_store.py:74 - [加载知识库]e:\Development\RAG_Agent开发\data\扫描一体机机器人100问.txt内容已经存在知识库内，跳过
+2026-04-19 22:13:04,588 - agent - INFO - vector_store.py:74 - [加载知识库]e:\Development\RAG_Agent开发\data\故障排除.txt内容已经存在知识库内，跳过
+2026-04-19 22:13:04,588 - agent - INFO - vector_store.py:74 - [加载知识库]e:\Development\RAG_Agent开发\data\维护保养.txt内容已经存在知识库内，跳过
+2026-04-19 22:13:04,588 - agent - INFO - vector_store.py:74 - [加载知识库]e:\Development\RAG_Agent开发\data\选购指南.txt内容已经存在知识库内，跳过
+2026-04-19 22:13:28,683 - agent - INFO - vector_store.py:74 - [加载知识库]e:\Development\RAG_Agent开发\data\扫地机器人100问.txt内容已经存在知识库内，跳过
+2026-04-19 22:13:28,684 - agent - INFO - vector_store.py:74 - [加载知识库]e:\Development\RAG_Agent开发\data\扫描一体机机器人100问.txt内容已经存在知识库内，跳过
+2026-04-19 22:13:28,684 - agent - INFO - vector_store.py:74 - [加载知识库]e:\Development\RAG_Agent开发\data\故障排除.txt内容已经存在知识库内，跳过
+2026-04-19 22:13:28,684 - agent - INFO - vector_store.py:74 - [加载知识库]e:\Development\RAG_Agent开发\data\维护保养.txt内容已经存在知识库内，跳过
+2026-04-19 22:13:28,684 - agent - INFO - vector_store.py:74 - [加载知识库]e:\Development\RAG_Agent开发\data\选购指南.txt内容已经存在知识库内，跳过
+2026-04-19 22:14:35,626 - agent - INFO - vector_store.py:74 - [加载知识库]e:\Development\RAG_Agent开发\data\扫地机器人100问.txt内容已经存在知识库内，跳过
+2026-04-19 22:14:35,627 - agent - INFO - vector_store.py:74 - [加载知识库]e:\Development\RAG_Agent开发\data\扫描一体机机器人100问.txt内容已经存在知识库内，跳过
+2026-04-19 22:14:35,627 - agent - INFO - vector_store.py:74 - [加载知识库]e:\Development\RAG_Agent开发\data\故障排除.txt内容已经存在知识库内，跳过
+2026-04-19 22:14:35,627 - agent - INFO - vector_store.py:74 - [加载知识库]e:\Development\RAG_Agent开发\data\维护保养.txt内容已经存在知识库内，跳过
+2026-04-19 22:14:35,627 - agent - INFO - vector_store.py:74 - [加载知识库]e:\Development\RAG_Agent开发\data\选购指南.txt内容已经存在知识库内，跳过

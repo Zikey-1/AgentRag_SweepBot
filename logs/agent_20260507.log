@@ -1,0 +1,15 @@
+2026-05-07 11:01:36,488 - agent - INFO - vector_store.py:72 - [加载知识库]e:\Development\RAG_Agent开发\data\扫地机器人100问.txt内容已经存在知识库内，跳过
+2026-05-07 11:01:36,488 - agent - INFO - vector_store.py:72 - [加载知识库]e:\Development\RAG_Agent开发\data\扫描一体机机器人100问.txt内容已经存在知识库内，跳过
+2026-05-07 11:01:36,489 - agent - INFO - vector_store.py:72 - [加载知识库]e:\Development\RAG_Agent开发\data\故障排除.txt内容已经存在知识库内，跳过
+2026-05-07 11:01:36,489 - agent - INFO - vector_store.py:72 - [加载知识库]e:\Development\RAG_Agent开发\data\维护保养.txt内容已经存在知识库内，跳过
+2026-05-07 11:01:36,491 - agent - INFO - vector_store.py:72 - [加载知识库]e:\Development\RAG_Agent开发\data\选购指南.txt内容已经存在知识库内，跳过
+2026-05-07 11:03:13,677 - agent - INFO - vector_store.py:72 - [加载知识库]e:\Development\RAG_Agent开发\data\扫地机器人100问.txt内容已经存在知识库内，跳过
+2026-05-07 11:03:13,677 - agent - INFO - vector_store.py:72 - [加载知识库]e:\Development\RAG_Agent开发\data\扫描一体机机器人100问.txt内容已经存在知识库内，跳过
+2026-05-07 11:03:13,677 - agent - INFO - vector_store.py:72 - [加载知识库]e:\Development\RAG_Agent开发\data\故障排除.txt内容已经存在知识库内，跳过
+2026-05-07 11:03:13,677 - agent - INFO - vector_store.py:72 - [加载知识库]e:\Development\RAG_Agent开发\data\维护保养.txt内容已经存在知识库内，跳过
+2026-05-07 11:03:13,677 - agent - INFO - vector_store.py:72 - [加载知识库]e:\Development\RAG_Agent开发\data\选购指南.txt内容已经存在知识库内，跳过
+2026-05-07 11:26:55,248 - agent - INFO - vector_store.py:94 - [加载知识库]e:\Development\RAG_Agent开发\data\扫地机器人100问.txt 内容加载成功
+2026-05-07 11:26:57,404 - agent - INFO - vector_store.py:94 - [加载知识库]e:\Development\RAG_Agent开发\data\扫描一体机机器人100问.txt 内容加载成功
+2026-05-07 11:26:59,259 - agent - INFO - vector_store.py:94 - [加载知识库]e:\Development\RAG_Agent开发\data\故障排除.txt 内容加载成功
+2026-05-07 11:27:01,314 - agent - INFO - vector_store.py:94 - [加载知识库]e:\Development\RAG_Agent开发\data\维护保养.txt 内容加载成功
+2026-05-07 11:27:03,409 - agent - INFO - vector_store.py:94 - [加载知识库]e:\Development\RAG_Agent开发\data\选购指南.txt 内容加载成功
